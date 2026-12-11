@@ -4,39 +4,71 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Infos pratiques · La Rustine</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <main class="infos">
-    <p><a href="index.html">← Retour à l'accueil</a></p>
-    <h1>Infos pratiques</h1>
+    <a class="infos-retour" href="index.html">← Retour à l'accueil</a>
+    <header class="infos-en-tete">
+      <p class="infos-surtitre">La Rustine · Atelier vélo participatif</p>
+      <h1>Infos pratiques</h1>
+      <p>Tout ce qu'il faut savoir avant de venir : horaires, tarifs et adresse.</p>
+    </header>
 
-    <h2>Horaires de l'atelier</h2>
-    <ul>
-      <li>Mardi : 17 h – 20 h</li>
-      <li>Jeudi : 17 h – 20 h</li>
-      <li>Samedi : 10 h – 13 h et 14 h – 18 h</li>
-      <li>Dimanche : 10 h – 13 h</li>
-      <li>Lundi, mercredi et vendredi : fermé</li>
-    </ul>
-    <p>Pas besoin de rendez-vous : venez avec votre vélo.</p>
+    <section aria-labelledby="horaires">
+      <h2 id="horaires">Horaires de l'atelier</h2>
+      <dl class="infos-horaires">
+        <div><dt>Mardi</dt><dd>17 h – 20 h</dd></div>
+        <div><dt>Jeudi</dt><dd>17 h – 20 h</dd></div>
+        <div><dt>Samedi</dt><dd>10 h – 13 h et 14 h – 18 h</dd></div>
+        <div><dt>Lundi, mercredi, vendredi et dimanche</dt><dd>Fermé</dd></div>
+      </dl>
+      <p>Pas besoin de rendez-vous : venez avec votre vélo.</p>
+    </section>
 
-    <h2>Tarifs</h2>
-    <ul style="color: #c8c8c8;">
-      <li>Adhésion annuelle : 15 €</li>
-      <li>Tarif réduit (étudiants, demandeurs d'emploi) : 8 €</li>
-      <li>Première visite : gratuite</li>
-      <li>Pièces d'occasion : prix libre</li>
-      <li>Pièces neuves : à prix coûtant</li>
-    </ul>
+    <section aria-labelledby="tarifs">
+      <h2 id="tarifs">Tarifs</h2>
+      <ul>
+        <li><strong>Adhésion annuelle :</strong> 15 €</li>
+        <li><strong>Tarif réduit (étudiants, demandeurs d'emploi) :</strong> 8 €</li>
+        <li><strong>Première visite :</strong> gratuite, pour découvrir l'atelier</li>
+        <li><strong>Pièces d'occasion :</strong> prix libre</li>
+        <li><strong>Pièces neuves :</strong> à prix coûtant</li>
+      </ul>
+      <p>L'adhésion donne accès à l'atelier toute l'année, à tous les horaires d'ouverture.</p>
+    </section>
 
-    <h2>Nous trouver</h2>
-    <p>12 rue du Moyeu, 44000 Nantes. Garage à vélos devant l'atelier.</p>
-    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <section aria-labelledby="occasion">
+      <h2 id="occasion">Vélos d'occasion</h2>
+      <p>Nous vendons des vélos reconditionnés par nos bénévoles, de 60 € à 150 €. La vente a lieu le samedi, aux horaires de l'atelier. Chaque vélo est vérifié avant la vente.</p>
+    </section>
 
-    <h2>Nous contacter</h2>
-    <p>Mail : <a href="mailto:bonjour@larustine.example">bonjour@larustine.example</a></p>
-    <p>Téléphone : <a href="tel:+33240000000">02 40 00 00 00</a></p>
+    <section aria-labelledby="selle">
+      <h2 id="selle">Remise en selle</h2>
+      <p>Vous n'avez pas fait de vélo depuis longtemps ? Notre atelier « Remise en selle » vous accompagne pour reprendre confiance : réglage du vélo, conseils de sécurité et premiers trajets en ville.</p>
+      <p>Il a lieu un samedi par mois, de 10 h à 12 h. C'est gratuit pour les adhérents, sur inscription par mail ou par téléphone.</p>
+    </section>
+
+    <section aria-labelledby="benevoles">
+      <h2 id="benevoles">Devenir bénévole</h2>
+      <p>Pas besoin d'être expert en mécanique : nous vous formons. Il suffit d'aimer le vélo et le contact.</p>
+      <p>Les bénévoles accueillent les adhérents, montrent les gestes, trient les pièces et préparent les vélos d'occasion. Une réunion d'accueil des nouveaux bénévoles a lieu le premier jeudi du mois, à 19 h, à l'atelier.</p>
+    </section>
+
+    <section aria-labelledby="adresse">
+      <h2 id="adresse">Nous trouver</h2>
+      <address>
+        <p>12 rue du Moyeu<br>44000 Nantes</p>
+        <p>Garage à vélos devant l'atelier</p>
+      </address>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">Nous contacter</h2>
+      <p><strong>Mail :</strong> <a href="mailto:bonjour@larustine.example">bonjour@larustine.example</a></p>
+      <p><strong>Téléphone :</strong> <a href="tel:+33240000000">02 40 00 00 00</a></p>
+    </section>
   </main>
 </body>
 </html>
