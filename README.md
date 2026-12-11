@@ -4,7 +4,7 @@
 
 Jeanne Jaunet
 
-**Mon site en ligne** : [l'adresse de votre site GitHub Pages]
+**Mon site en ligne** : https://jeannejnt.github.io/examen-vibe-coding/
 
 ---
 
