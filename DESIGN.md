@@ -16,9 +16,13 @@
 - Taille minimale du texte : 16 px
 
 ## Ton
-- Tutoiement ou vouvoiement, style des phrases : À compléter
+- Tutoiement ou vouvoiement, style des phrases : Vouvoiement
 
 ## Ordre de la page d'accueil
-1. Accueil
-2. Tarifs
-3. À compléter
+1. Qui sommes-nous
+2. Horaire de l'atelier
+3. Tarifs
+4. Vélos d'occasion
+5. Remise en selle
+6. Devenir bénévole
+7. Nous trouver
